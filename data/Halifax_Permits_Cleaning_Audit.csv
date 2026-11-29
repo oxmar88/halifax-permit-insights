@@ -1,0 +1,14 @@
+Filter,Retained,Removed at step
+Issued source rows,19588,0
+Nonmissing permit ID,19588,0
+One row per ID,17073,2515
+Issuance date available,14877,2196
+Submission date available,14876,1
+Nonnegative date interval,14876,0
+Residential building permit,11836,3040
+Exactly one net new home,5657,6179
+Three selected work types,5657,0
+Issued during 2023–2025,2820,2837
+Matched stage history,2820,0
+Usable stage measurements,2820,0
+Stage total within one day,2752,68
